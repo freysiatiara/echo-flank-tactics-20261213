@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echo Flank Tactics — grid moves, ranges, turn order, enemy force</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div id="brand">
+    <h1>ECHO FLANK <span>TACTICS</span></h1>
+    <p>Leave an <b>Echo</b> where you stood — strike a foe beside an ally or Echo for a <b>FLANK</b>.</p>
+  </div>
+  <div id="objective-box">
+    <div id="map-name">Map 1 · Sunken Causeway</div>
+    <div id="objective">OBJECTIVE: Defeat the Warden force (5) · your squad of 4 must survive</div>
+  </div>
+  <div id="round-box"><span id="round-label">ROUND 1</span><span id="phase-label">YOUR MOVE</span></div>
+</header>
+<section id="turn-order-bar" aria-label="Turn order">
+  <span id="turn-order-title">TURN ORDER →</span>
+  <div id="turn-order"></div>
+</section>
+<main id="layout">
+  <section id="board-wrap">
+    <canvas id="board" width="682" height="496"></canvas>
+    <div id="banner" hidden></div>
+    <div id="board-legend">
+      <span><i class="sw move-sw"></i>Move</span>
+      <span><i class="sw range-sw"></i>Attack range</span>
+      <span><i class="sw echo-sw"></i>Echo (flank anchor)</span>
+      <span>🌲 Forest / Ruins = cover −25% hit</span>
+      <span>▲ Hill = +10% hit, +1 dmg</span>
+      <span>≈ Water blocks</span>
+    </div>
+  </section>
+  <aside id="side-panel">
+    <section id="active-card" class="card"></section>
+    <section id="preview-card" class="card"></section>
+    <section id="actions-card" class="card">
+      <button id="btn-wait" type="button">Wait / End activation <kbd>Space</kbd></button>
+      <button id="btn-undo" type="button">Undo move <kbd>U</kbd></button>
+      <button id="btn-restart" type="button">Restart map <kbd>R</kbd></button>
+      <button id="btn-sound" type="button">Sound: on</button>
+    </section>
+    <section id="log-card" class="card">
+      <h2>Battle log — why every shot hit or missed</h2>
+      <ol id="battle-log"></ol>
+    </section>
+  </aside>
+</main>
+<footer id="help-bar">
+  <span><b>Mouse:</b> click blue tile to move · click red-ringed foe to attack (preview first)</span>
+  <span><b>Keys:</b> WASD/arrows cursor · Enter confirm · Tab inspect squad · Space wait · U undo · R restart</span>
+  <span id="squad-status"></span>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
