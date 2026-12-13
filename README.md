@@ -1,4 +1,6 @@
-# Echo Flank Tactics — grid moves, ranges, turn order & enemy force
+# echo-flank-tactics-20261213
+
+## Echo Flank Tactics — grid moves, ranges, turn order & enemy force
 
 [![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
 [![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/freysiatiara/echo-flank-tactics-20261213/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
